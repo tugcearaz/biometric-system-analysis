@@ -1,4 +1,4 @@
-# bsm361-biometric-system-analysis
+# Biometric System Analysis
 
 
 Bu projede bir biyometrik tanıma sisteminin performansı analiz edilmiştir. 
